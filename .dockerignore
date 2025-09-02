@@ -1,0 +1,19 @@
+# Ignore Git
+.git/
+.gitignore
+
+# Ignore test data
+testdata/
+
+# Ignore Go modules cache
+.cache/
+
+# Exclude artifacts
+README.md
+.vscode/
+.DS_Store
+
+# Exclude temporary files and logs
+tmp/
+logs/
+*.log
