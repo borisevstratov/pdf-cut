@@ -39,7 +39,7 @@ docker compose up -d
 
 ### Health
 
-**GET** `/health`  — Useful for health checks.
+**GET** `/health`  — Health check.
 
 ---
 
@@ -49,8 +49,8 @@ docker compose up -d
 
 **Payload:**  
 
-- `file` (multipart/form-data, optional): PDF upload  
-- `url` (form-data, optional): link to a remote PDF  
+- `file` (multipart/form-data, optional): PDF file  
+- `url` (form-data, optional): Public link to a remote PDF  
 
 **Response:** compressed PDF file  
 
@@ -62,8 +62,8 @@ docker compose up -d
 
 **Payload:**  
 
-- `file` (multipart/form-data, optional): PDF upload  
-- `url` (form-data, optional): link to a remote PDF  
+- `file` (multipart/form-data, optional): PDF file  
+- `url` (form-data, optional): Public link to a remote PDF  
 - `pageStart` (integer, required): first page to include  
 - `pageEnd` (integer, required): last page to include  
 
@@ -77,8 +77,8 @@ docker compose up -d
 
 **Payload:**  
 
-- `files` (multipart/form-data, optional): multiple PDF uploads  
-- `urls` (form-data, optional): JSON array of links to PDFs  
+- `files` (multipart/form-data, optional): Multiple PDF files  
+- `urls` (form-data, optional): JSON array of public links to PDFs  
 
   ```json
   ["https://example.com/a.pdf", "https://example.com/b.pdf"]
