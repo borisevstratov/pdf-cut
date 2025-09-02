@@ -2,9 +2,8 @@
 
 A tiny, fast, and straightforward REST API for working with PDF files. No complex SDKs. Just pure HTTP.
 
-![GitHub License](https://img.shields.io/github/license/borisevstratov/pdf-cut)
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/borisevstratov/pdf-cut/total)
-![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/borisevstratov/pdf-cut/build)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/borisevstratov/pdf-cut/build.yml)
 
 ---
 
